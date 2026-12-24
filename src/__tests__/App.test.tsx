@@ -117,5 +117,12 @@ describe('Cao Huu Tri Portfolio App', () => {
       'href',
       'https://www.linkedin.com/in/caohuutri'
     );
+    expect(screen.getByRole('link', { name: /@caohuutri/i })).toHaveAttribute(
+      'href',
+      'https://github.com/caohuutri'
+    );
+    expect(
+      screen.getAllByRole('link').some((a) => a.getAttribute('href') === 'https://github.com/caohuutri/V-ClosetProject')
+    ).toBe(true);
   });
 });

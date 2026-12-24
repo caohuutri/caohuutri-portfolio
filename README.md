@@ -31,7 +31,7 @@ All personal details, project case studies, metrics, and contact links live in [
 
 ### Option 1: Vercel (Recommended)
 
-1. Push your repository to GitHub (`https://github.com/taocochoi223/caohuutri-portfolio`).
+1. Push your repository to GitHub (`https://github.com/caohuutri/caohuutri-portfolio`).
 2. Go to [vercel.com](https://vercel.com), click **Add New → Project**, and import `caohuutri-portfolio`.
 3. Vercel automatically detects Vite (`Build Command: npm run build`, `Output Directory: dist`). `vercel.json` is already included for SPA routing.
 4. Click **Deploy**.
@@ -47,5 +47,5 @@ All personal details, project case studies, metrics, and contact links live in [
 
 ### Option 3: GitHub Pages
 
-1. If hosting at `https://taocochoi223.github.io/caohuutri-portfolio/`, add `base: '/caohuutri-portfolio/'` in `vite.config.ts`.
+1. If hosting at `https://caohuutri.github.io/caohuutri-portfolio/`, add `base: '/caohuutri-portfolio/'` in `vite.config.ts`.
 2. Build `dist/` via GitHub Actions (`actions/deploy-pages`) or push `dist/` to `gh-pages`.

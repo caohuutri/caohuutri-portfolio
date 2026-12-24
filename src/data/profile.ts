@@ -31,8 +31,8 @@ export const profile: ProfileData = {
   phone: '0356702429',
   phoneDisplay: '0356 702 429',
   zaloUrl: 'https://zalo.me/0356702429',
-  githubUrl: 'https://github.com/taocochoi223',
-  githubHandle: '@taocochoi223',
+  githubUrl: 'https://github.com/caohuutri',
+  githubHandle: '@caohuutri',
   // Set your LinkedIn URL here when available (e.g. 'https://www.linkedin.com/in/caohuutri')
   linkedinUrl: 'https://www.linkedin.com/in/caohuutri',
   // Place your CV file at public/cv.pdf and set cvUrl: '/cv.pdf' to show the Download CV button.
@@ -310,7 +310,7 @@ export const profile: ProfileData = {
         en: '95+ non-merge commits (#1 contributor)',
         vi: '95+ commits code thực (#1 contributor)',
       },
-      repoUrl: 'https://github.com/taocochoi223/V-ClosetProject',
+      repoUrl: 'https://github.com/caohuutri/V-ClosetProject',
       repoNote: {
         en: 'Personal GitHub Repository',
         vi: 'Repository trên GitHub cá nhân',
