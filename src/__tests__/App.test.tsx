@@ -24,6 +24,13 @@ describe('Cao Huu Tri Portfolio App', () => {
 
     expect(screen.getByText(/Software Development Lifecycle Specialization/i)).toBeInTheDocument();
     expect(
+      screen.getByText(/Cử nhân Kỹ thuật Phần mềm \(Software Engineering\)/i)
+    ).toBeInTheDocument();
+    expect(screen.getByText('OOP & SOLID')).toBeInTheDocument();
+    expect(screen.getByText('Clean Code')).toBeInTheDocument();
+    expect(screen.getByText('Repository Pattern')).toBeInTheDocument();
+    expect(screen.getByText('SQL Queries')).toBeInTheDocument();
+    expect(
       screen.getByText(/FPT Software \(TP\.HCM\) • Nhóm dự án HematologyLab/i)
     ).toBeInTheDocument();
     expect(

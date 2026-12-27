@@ -97,7 +97,7 @@ export const uiCopy: Record<
       eyebrow: 'FEATURED ENGINEERING CASE STUDIES',
       title: 'Production-Architected Systems',
       subtitle:
-        'Deep dives into real systems where I led backend architecture, concurrency safety, third-party integrations, and Cloud VPS deployment.',
+        'Deep dives into real team projects covering backend architecture, database concurrency, third-party integrations, automated testing, and Linux Cloud VPS deployment.',
       roleLabel: 'Role & Contribution',
       stackLabel: 'Verified Tech Stack',
       deepDiveLabel: 'Engineering Deep-Dives',
@@ -171,7 +171,7 @@ export const uiCopy: Record<
       eyebrow: 'DỰ ÁN KỸ THUẬT TIÊU BIỂU',
       title: 'Các Hệ thống Thiết kế Chuẩn Production',
       subtitle:
-        'Phân tích chi tiết các hệ thống thực tế nơi tôi trực tiếp phụ trách kiến trúc Backend, an toàn đồng thời, tích hợp dịch vụ ngoài và triển khai Cloud VPS.',
+        'Phân tích chi tiết các dự án thực tế từ kiến trúc Backend, xử lý đồng thời CSDL, tích hợp dịch vụ bên thứ ba đến kiểm thử tự động và triển khai Linux Cloud VPS.',
       roleLabel: 'Vai trò & Đóng góp',
       stackLabel: 'Công nghệ sử dụng',
       deepDiveLabel: 'Phân tích Kỹ thuật Chuyên sâu',
